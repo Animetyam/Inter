@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'https' " />
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'http' " />
+  <ItemGroup>
+    <None Remove="Controllers\" />
+    <None Remove="Views\" />
+    <None Remove="API\" />
+    <None Remove="DataBaseFunction\" />
+    <None Remove="Models\" />
+    <None Remove="Telegram\" />
+    <None Remove="WorkerService\" />
+    <None Remove="Views\Home\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+    <Folder Include="Views\" />
+    <Folder Include="API\" />
+    <Folder Include="DataBaseFunction\" />
+    <Folder Include="Models\" />
+    <Folder Include="Telegram\" />
+    <Folder Include="WorkerService\" />
+    <Folder Include="Views\Home\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Remove="Views\Button\EmptyHtmlFile.cshtml" />
+    <Content Remove="Views\CurrentConfig\CurrentConfig.cshtml" />
+    <Content Remove="Views\AppConfig\Changer.cshtml" />
+    <Content Remove="Views\AppConfig\ChangeConf.cshtml" />
+    <Content Remove="Views\AppConfig\Index3.cshtml" />
+    <Content Remove="Views\ApiConfig\Index.cshtml" />
+    <Content Remove="Views\ApiConfig\NoInfo.cshtml" />
+    <Content Remove="Views\ApiConfig\Res.cshtml" />
+    <Content Remove="Views\ApiConfig\Search.cshtml" />
+    <Content Remove="Views\Hub\Home.cshtml" />
+    <Content Remove="Views\Home\Index.cshtml" />
+    <Content Remove="wwwroot\Images\logo.png" />
+    <Content Remove="Views\Home\Search.cshtml" />
+    <Content Remove="Views\Home\Delete.cshtml" />
+    <Content Remove="Views\Home\Delete1.cshtml" />
+    <Content Remove="Views\Home\Confirm.cshtml" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="MongoDB.Driver" Version="2.24.0" />
+    <PackageReference Include="Telegram.Bot" Version="19.0.0" />
+    <PackageReference Include="Serilog" Version="3.1.1" />
+    <PackageReference Include="Serilog.Sinks.MongoDB" Version="5.4.1" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.1" />
+    <PackageReference Include="SharpPcap" Version="6.3.0" />
+    <PackageReference Include="PacketDotNet" Version="1.4.7" />
+  </ItemGroup>
+</Project>

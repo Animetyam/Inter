@@ -1,0 +1,210 @@
+﻿<head>
+    <title>UsaSpendingHelper</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Burned&family=Rubik+Dirt&family=Russo+One&family=Seymour+One&display=swap" rel="stylesheet">
+</head>
+<header>
+    <div class="logo">
+        <div class="us-flag"></div>
+    </div>
+    <a href="/" style="text-decoration: none;"><h1>UsaSpendingHelper </h1></a>
+</header>
+
+<div class="container">
+    <h2>Введите название компании для поиска</h2>
+    <form method="post">
+        <p>
+            <input type="text" name="searchText" />
+        <p style="position: relative; top: 5px">
+            <input type="submit" value="Поиск" class="my-button" />
+    </form>
+</div>
+<footer>
+    &copy; 2024 UsaSpendingHelper
+</footer>
+
+<style type="text/css">
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #5CDB95;
+        font-family: "Russo One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .container {
+        padding: 20px 50px;
+    }
+
+    footer {
+        position: fixed;
+        width: 100%;
+        bottom: 0;
+        background-color: #05386B;
+        color: white;
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+    header {
+        background-color: #5CDB95;
+        color: #FFFFFF;
+        padding: 10px 20px;
+        border-bottom: 4px solid #05386B;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+    }
+
+    h1 {
+        display: inline;
+        font-size: 35px;
+        color: #05386B;
+        font-family: "Russo One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        /*font-family: "Audiowide", sans-serif;*/
+    }
+
+    h2 {
+        font-size: 35px;
+        margin: 20px;
+        color: #05386B;
+        font-weight: 400;
+    }
+
+    p {
+        display: inline-block;
+        font-size: 25px;
+        margin: 20px;
+        color: #05386B;
+        font-weight: 100;
+    }
+
+    .logo {
+        display: inline-block;
+        margin-right: 10px;
+    }
+
+    button {
+        font-size: 20px;
+        color: #05386B;
+        font-family: "Russo One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        margin-left: 30px;
+        background-color: #EDF5E1;
+        border: 3px solid #EDF5E1;
+        border-radius: 10px;
+    }
+
+    .my-button {
+        font-size: 35px;
+        color: #05386B;
+        font-family: "Russo One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        background-color: #EDF5E1;
+        border: 3px solid #05386B;
+        border-radius: 10px;
+    }
+
+    input[type="text"] {
+        width: 760px;
+        padding: 18px 20px;
+        margin: 12px 0px;
+        box-sizing: border-box;
+        border: 3px solid #05386B;
+        border-radius: 10px;
+        background-color: #EDF5E1;
+    }
+
+        input[type="text"]:focus {
+            background-color: #EDF5E1;
+        }
+
+    .custom-rectangle {
+        width: 1000px;
+        background-color: #05386B;
+        color: #EDF5E1;
+        text-align: center;
+        padding: 20px;
+        margin: 20px 20px;
+        border-radius: 10px;
+        border: 3px solid #EDF5E1;
+        font-size: 25px;
+    }
+
+    .custom-rectangle1 {
+        width: 700px;
+        background-color: #05386B;
+        color: #EDF5E1;
+        text-align: center;
+        margin: 20px 150px;
+        border-radius: 10px;
+        border: 3px solid #EDF5E1;
+        text-align: left;
+        padding: 20px;
+    }
+
+    .blu-text {
+        font-size: 20px;
+        color: #EDF5E1;
+        margin: 10px 0px;
+    }
+
+    .confchange {
+    }
+
+    .blue-rectangle {
+        display: inline-block;
+        font-size: 20px;
+        width: 550px;
+        height: 70px;
+        background-color: #05386B;
+        padding: 10px;
+        color: #EDF5E1;
+        font-family: "Russo One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        position: static;
+        border-radius: 10px;
+        border: 3px solid #EDF5E1;
+    }
+
+    .us-flag {
+        position: relative;
+        top: 10px;
+        height: 40px;
+        width: 76px;
+        border: solid 3px #EDF5E1;
+        border-radius: 10px;
+        background: repeating-linear-gradient(red 0% 7.69%, white 7.69% 15.38%);
+    }
+
+
+        .us-flag::before {
+            position: absolute;
+            display: block;
+            content: "";
+            height: 53.85%;
+            width: 40%;
+            background: #05386B;
+            border-top-left-radius: 5px;
+        }
+
+        .us-flag::after {
+            font-size: 10px;
+            position: absolute;
+            display: block;
+            height: 53.85%;
+            width: 40%;
+            content: "USA";
+            text-align: center;
+            top: 5px;
+            color: white;
+        }
+</style>
